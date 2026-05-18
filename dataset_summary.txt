@@ -1,0 +1,43 @@
+==================================================
+DATASET SUMMARY
+==================================================
+
+ROADS
+Road Nodes: 277
+Road Edges: 433
+
+DEMAND
+Hotspots: 3
+Demand Points: 243
+
+RADIO UNITS
+Primary RUs: 75
+Backup RUs: 15
+Existing RUs: 5
+New RUs: 70
+
+DISTRIBUTED UNITS
+DUs: 15
+Existing DUs: 1
+New DUs: 14
+
+CENTRALISED UNITS
+CUs: 1
+
+PATHS
+RU-DU Paths: 1125
+RU-DU New Paths: 1050
+RU-DU Existing Paths: 75
+RU-DU Existing Graph Paths: 5
+DU-CU Paths: 15
+DU-CU New Paths: 14
+DU-CU Existing Paths: 1
+
+USERS
+Total Users: 898
+Hotspot Users: 158
+Standard Users: 740
+
+==================================================
+TOTAL OBJECTS: 4335
+==================================================

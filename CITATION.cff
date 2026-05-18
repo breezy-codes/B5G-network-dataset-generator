@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+
+title: "B5G Network Dataset Generator"
+
+message: >
+  If you use this repository, datasets, or implementations
+  in academic work, please cite the repository.
+
+type: software
+
+authors:
+  - family-names: "Laird"
+    given-names: "Brianna"
+    affiliation: "Deakin University"
+    orcid: "https://orcid.org/0009-0005-9841-3691"
+
+abstract: >
+  Dataset generator for Beyond 5G (B5G) network planning algorithms, works with both MILP and Genetic Algorithm approaches, and includes support for O-RAN and optical X-haul network scenarios.
+
+keywords:
+  - O-RAN
+  - Beyond 5G
+  - Network Planning
+  - MILP
+  - Genetic Algorithm
+  - Telecommunications
+  - Optical X-haul
+
+license: "GPL-3.0"
+
+repository-code: "https://github.com/breezy-codes/B5G-network-dataset-generator"
+
+url: "https://github.com/breezy-codes/B5G-network-dataset-generator"
+
+version: "1.0.0"
+
+date-released: 2026-05-18
