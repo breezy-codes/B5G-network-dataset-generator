@@ -274,7 +274,29 @@ def build_map_with_legend():
         """Creates a Folium map with all layers and features."""
         map_centre = get_map_center_from_roads(road_edges_data)
         # Create the map with the specified center and zoom level
-        m = folium.Map(location=map_centre, zoom_start=14, tiles="OpenStreetMap")
+        m = folium.Map(location=map_centre, zoom_start=14,tiles=None)
+
+        # Refer to docs/basemaps.md for information about available basemaps.
+
+        # OpenStreetMap (default)
+        folium.TileLayer(
+            tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            attr="&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors",
+            name="OpenStreetMap",
+            referrer_policy="strict-origin",
+        ).add_to(m)
+
+        # CARTO Voyager
+        # Requires a personal CARTO API key. See docs/basemaps.md.
+        #
+        # folium.TileLayer(
+        #     tiles="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=YOUR_KEY",
+        #     attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, &copy; <a href="https://carto.com/attributions">CARTO</a>',
+        #     subdomains="abcd",
+        #     max_zoom=20,
+        #     name="CARTO Voyager",
+        # ).add_to(m)
+        
         add_grid_squares(grid_data, m)
         
         add_existing_paths(m, ru_du_paths, road_edges_data, "RU to DU Paths (Existing)", color="black")
